@@ -1,0 +1,64 @@
+.calculator-button {
+    transition: all 0.1s ease-in-out;
+    border: 1px solid #dcdee2;
+    background-color: white;
+}
+
+.calculator-button:hover {
+    background-color: #f3f4f6;
+}
+
+.calculator-button:active {
+    background-color: #e5e7eb;
+}
+
+.equals-button {
+    background-color: #0078d4;
+    color: white;
+    border: none;
+}
+
+.equals-button:hover {
+    background-color: #106ebe;
+}
+
+/* Memory button */
+.memory-button {
+    color: #6b7280;
+    cursor: default;
+}
+
+.memory-button + .memory-button {
+    margin-left: 2px;
+}
+
+.memory-button:hover {
+    background-color: rgba(249, 250, 251, 1);
+}
+
+.memory-button.active {
+    cursor: pointer;
+    color: #333;
+    font-weight: 600;
+}
+
+.memory-button.active:hover {
+    background-color: #ededed;
+}
+
+/* Animation */
+
+@keyframes slide-up {
+  0% {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s ease-out;
+}
